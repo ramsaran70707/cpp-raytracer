@@ -1,0 +1,7 @@
+build/
+*.ppm
+render.png
+smoke.png
+preview.png
+.vscode/
+.DS_Store
